@@ -1,0 +1,12 @@
+#+odt_preferred_output_format: pdf
+
+side-by-side images
+
+#+ATTR_ODT: :list-table t
+- 
+  - 
+    #+CAPTION: A Unicorn
+    [[file:media/image10.png]]
+  - 
+    #+CAPTION: Yet another Unicorn
+    [[file:media/image10.png]]

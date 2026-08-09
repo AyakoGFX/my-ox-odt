@@ -1,0 +1,102 @@
+#+TITLE: Custom Styles in org-mode-ox-odt
+#+AUTHOR: Presentation Notes
+#+OPTIONS: toc:t num:t
+
+* Overview: What Are ODT Custom Style Keywords?
+
+An OpenDocument file (=.odt=) is a compressed ZIP archive containing underlying XML files:
+- *=styles.xml=*: Defines named document-wide styles, page layouts (master styles), headers, and footers.
+- *=content.xml=*: Holds document text and local (automatic) formatting applied directly to paragraphs or text spans.
+
+The =#+ODT_*= keywords allow you to inject custom OpenDocument XML snippets directly into these underlying XML structures during Org-mode export without modifying external template files.
+
+* Key Keywords & Examples
+
+** =#+ODT_EXTRA_STYLES=
+- *Target:* Injects named XML style definitions into =<office:styles>= inside =styles.xml=.
+- *Use Case:* Creating reusable, named custom styles (paragraph, character, graphic) applied via =#+ATTR_ODT: :style "StyleName"=.
+
+*** Example
+#+BEGIN_SRC org
+#+ODT_EXTRA_STYLES: <style:style style:name="Text_body_large"
+#+ODT_EXTRA_STYLES:              style:family="paragraph"
+#+ODT_EXTRA_STYLES:              style:parent-style-name="Text_body">
+#+ODT_EXTRA_STYLES:   <style:text-properties fo:font-size="150%"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+* Heading
+#+ATTR_ODT: :style "Text_body_large"
+This paragraph uses the custom 150% font size style defined above.
+#+END_SRC
+
+** =#+ODT_AUTOMATIC_STYLES=
+- *Target:* Injects XML definitions into =<office:automatic-styles>= inside =content.xml=.
+- *Use Case:* Fine-grained, document-content specific styles that apply to individual text blocks (e.g., drop caps).
+
+*** Example
+#+BEGIN_SRC org
+#+ODT_AUTOMATIC_STYLES: <style:style style:name="DropCaps"
+#+ODT_AUTOMATIC_STYLES:              style:family="paragraph"
+#+ODT_AUTOMATIC_STYLES:              style:parent-style-name="Text_body">
+#+ODT_AUTOMATIC_STYLES:  <style:paragraph-properties>
+#+ODT_AUTOMATIC_STYLES:   <style:drop-cap style:lines="3"/>
+#+ODT_AUTOMATIC_STYLES:  </style:paragraph-properties>
+#+ODT_AUTOMATIC_STYLES: </style:style>
+
+#+ATTR_ODT: :style "DropCaps"
+Once upon a time in a distant land, there lived a programmer...
+#+END_SRC
+
+** =#+ODT_MASTER_STYLES= and =#+ODT_EXTRA_AUTOMATIC_STYLES=
+- *Target:* 
+  - =#+ODT_MASTER_STYLES=: Injects page templates into =<office:master-styles>= in =styles.xml= (headers, footers, page orientation).
+  - =#+ODT_EXTRA_AUTOMATIC_STYLES=: Injects page dimensions and margin rules into =<office:automatic-styles>= in =styles.xml=.
+- *Use Case:* Defining page layouts, headers, footers, margins, and landscape orientation.
+
+*** Example
+#+BEGIN_SRC org
+#+ODT_EXTRA_AUTOMATIC_STYLES: <style:page-layout style:name="MyLandscape">
+#+ODT_EXTRA_AUTOMATIC_STYLES:   <style:page-layout-properties
+#+ODT_EXTRA_AUTOMATIC_STYLES:       fo:page-width="29.7cm"
+#+ODT_EXTRA_AUTOMATIC_STYLES:       fo:page-height="21.0cm"
+#+ODT_EXTRA_AUTOMATIC_STYLES:       style:print-orientation="landscape"
+#+ODT_EXTRA_AUTOMATIC_STYLES:       fo:margin-top="2cm" fo:margin-bottom="2cm"/>
+#+ODT_EXTRA_AUTOMATIC_STYLES: </style:page-layout>
+
+#+ODT_MASTER_STYLES: <style:master-page style:name="Standard" style:page-layout-name="MyLandscape">
+#+ODT_MASTER_STYLES:   <style:header>
+#+ODT_MASTER_STYLES:     <text:p>Header Text for Landscape Page</text:p>
+#+ODT_MASTER_STYLES:   </style:header>
+#+ODT_MASTER_STYLES: </style:master-page>
+#+END_SRC
+
+** =#+ODT_EXTRA_IMAGES=
+- *Target:* Embeds local files directly into the generated =.odt= ZIP package inside the =Pictures/= directory.
+- *Use Case:* Providing assets for headers/footers or master pages (such as logos) that are not part of the standard Org document body.
+
+*** Example
+#+BEGIN_SRC org
+# Embedded image file stored inside the resulting .odt package
+#+ODT_EXTRA_IMAGES: Pictures/logo.png
+
+# Header definition referencing the embedded image
+#+ODT_MASTER_STYLES: <style:master-page style:name="Standard" style:page-layout-name="Mpm1">
+#+ODT_MASTER_STYLES:   <style:header>
+#+ODT_MASTER_STYLES:     <text:p>
+#+ODT_MASTER_STYLES:       <draw:frame svg:width="2cm" svg:height="2cm">
+#+ODT_MASTER_STYLES:         <draw:image xlink:href="Pictures/logo.png" xlink:type="simple" xlink:show="embed" xlink:actuate="onLoad"/>
+#+ODT_MASTER_STYLES:       </draw:frame>
+#+ODT_MASTER_STYLES:     </text:p>
+#+ODT_MASTER_STYLES:   </style:header>
+#+ODT_MASTER_STYLES: </style:master-page>
+#+END_SRC
+
+* Summary
+
+| Keyword                    | File        | Usage                           |
+|----------------------------+-------------+---------------------------------|
+| ODT_EXTRA_STYLES           | styles.xml  | Global paragraph & text styles  |
+| ODT_AUTOMATIC_STYLES       | content.xml | One-off paragraph formatting    |
+| ODT_MASTER_STYLES          | styles.xml  | Headers, footers & page layouts |
+| ODT_EXTRA_AUTOMATIC_STYLES | styles.xml  | Margins & page size             |
+| ODT_EXTRA_IMAGES           | ODT ZIP     | Header/footer logo files        |

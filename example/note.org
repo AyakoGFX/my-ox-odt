@@ -1,0 +1,235 @@
+#+AUTHOR: kishore
+#+DATE: <2026-08-06 Thu>
+#+TITLE: NOTES ON James Brahâs 
+#+SUBTITLE: Ancient Hindu Astrology For the Modern Western Astrologer Revised and Expanded 2020 Edition (James Braha)
+#+OPTIONS: num:nil toc:nil H:9
+#+odt_preferred_output_format: pdf
+#+odt_styles_file: ./ef-summer-tmp.ott
+
+#+ODT_EXTRA_STYLES: <style:style style:name="PageBreak" style:family="paragraph"
+#+ODT_EXTRA_STYLES:              style:parent-style-name="Standard">
+#+ODT_EXTRA_STYLES:   <style:paragraph-properties fo:break-before="page"/>
+#+ODT_EXTRA_STYLES: </style:style>
+#+MACRO: pagebreak #+ODT: <text:p text:style-name="PageBreak"/>
+
+#+ATTR_ODT: :scale 0.3
+[[file:media/image1.jpg]]
+
+* The technique that author used that did not work for him are
+1. Vargottama
+2. Neechabhanga Rajayoga
+
+{{{pagebreak}}}
+
+* SYMBOLS & glyph 
+** The Planets glyph
+| Sun     | ☉ |
+| Moon    | ☾ |
+| Mercury | ☿ |
+| Venus   | ♀ |
+| Mars    | ♂ |
+| Jupiter | ♃ |
+| Saturn  | ♄ |
+| Rahu    | ☊ |
+| Ketu    | ☋ |
+
+** The Zodiac glyph
+| Aries       | ♈︎ |
+| Taurus      | ♉︎ |
+| Gemini      | ♊︎ |
+| Cancer      | ♋︎ |
+| Leo         | ♌︎ |
+| Virgo       | ♍︎ |
+| Libra       | ♎︎ |
+| Scorpio     | ♏︎ |
+| Sagittarius | ♐︎ |
+| Capricorn   | ♑︎ |
+| Aquarius    | ♒︎ |
+| Pisces      | ♓︎ |
+
+{{{pagebreak}}}
+
+** PLANETARY SYMBOLS
+[[file:media/image2.png]]
+
+** SIGN SYMBOLS
+[[file:media/image3.png]]
+
+{{{pagebreak}}}
+
+** PLANETARY DIRECTIONS
+[[file:media/image4.png]]
+
+** BODY RULERSHIPS
+[[file:media/image5.png]]
+
+{{{pagebreak}}}
+** South and North Indian Chart
+#+CAPTION: South Chatr 
+#+ATTR_ODT: :scale 0.5
+[[file:media/image6.png]]
+
+#+CAPTION: North Chatr 
+#+ATTR_ODT: :scale 0.5
+[[file:media/image7.png]] 
+
+{{{pagebreak}}}
+** My zodiac charts
+#+ATTR_ODT: :list-table t
+- 
+  - 
+    #+ATTR_ODT: :width 7 :height 7
+    #+CAPTION: English 
+    [[file:media/image8.png]]
+  - 
+    #+ATTR_ODT: :width 7 :height 7
+    #+CAPTION: Thanglish 
+    [[file:media/image9.png]]
+
+#+ATTR_ODT: :list-table t
+- 
+  - 
+    #+ATTR_ODT: :width 7 :height 7
+    #+CAPTION: Tamil
+    [[file:media/image6.png]]
+  - 
+     #+ATTR_ODT: :width 7 :height 7
+     #+CAPTION: all 2 in 1
+     [[file:media/image11.png]]
+
+
+{{{pagebreak}}}
+
+* Important
+Always bear in mind that the foundation of any horoscope belongs to the *Sun*, *Moon*,and *ascendant*. If they are all strong and well disposed, the person has great confidence and ability to function in the world. If these influences are weak and afflicted, worldly life is stressful and difficult.
+
+{{{pagebreak}}}
+
+* The Planets 
+** ☉ THE SUN Atmakaraka 
+Page 51
+
+*** INDICATIONS OF THE SUN
+- father
+- the soul, ego
+- power, ambition
+- vitality, dignity, self-reliance
+- authority or RulerShip position
+- government
+- vocation
+- professional status, position, popularity
+- physicians, chemists, druggists
+-  the eyes, vision
+-  the heart
+-  copper, gold
+-  eastern direction
+-  Sunday
+-  red ruby
+-  the color gold
+
+{{{pagebreak}}}
+
+**** Quote
+#+begin_quote
+planet that is posited within 8 degrees of the Sun is burnt This condition is called combust 
+The negative effects of the Sun are somewhat easily altered when the Sun is aspected
+by a benefic.
+
+Therefore, when aspected by *Venus*, *Jupiter*, *Mercury*, or the *Moon*, the
+oSun will produce rather beneficial results. Also, as all planets have certain house
+placements where their energy is more compatible, so it is that the Sun produces excellent
+results in the *upachaya*, or growing houses /(3rd, 6th, 10th, and 11th),/ where malefics
+are welcomed.
+
+The best placement for the Sun is the 10th house, where it receives dik
+bala, or directional strength. The dik bala status means all of the Sun’s significations
+(willpower, leadership, father, etc.) and the houses the Sun rules become stronger.
+It also functions at its optimum in Aries, its exalted, or uchcha, sign. It is weakest in
+Libra, its fallen, or neecha sign. And it gives very good results in Leo, its swakshetra, or own house.
+
+The friends who welcome the Sun in
+their houses are the Moon, Mars, and Jupiter. Venus and Saturn are enemies, while
+Mercury is Neutral to the Sun. 
+#+end_quote
+{{{pagebreak}}}
+
+** ☾ MOON The Most Important 
+Page 53
+
+Most Important next to ascendant
+
+*Waxing Moon* (Shukla Paksha):
+ - /The Moon is moving away from the Sun, heading towards the point directly opposite it (7 houses away / 180°) Vedic term: Shukla Paksha/
+#+ATTR_ODT: :anchor paragraph :width 5
+[[file:media/image12.png]]
+
+*Waning Moon* (Krishna Paksha):
+ - /The Moon has passed the opposite point (Full Moon) and is now moving back towards the Sun to meet it again. Vedic term: Krishna Paksha/
+
+{{{pagebreak}}}
+*** INDICATIONS OF THE MOON
+-	mother
+-	females
+-	the mind, common sense, memory
+-	the public, mass consciousness
+-	emotions
+-	general well being (affluence, fortune, recognition and fame)
+-	fluctuations, moodiness, instability
+-	sensitivity, femininity
+-	milk, grains, liquids
+-	growth (health in childhood), fertility
+-	cooks, nurses, caterers I
+-	eyesight
+-	breasts, brain, stomach
+-	pearls
+-	the metal silver
+-	northwestern direction
+-	Monday
+{{{pagebreak}}}
+**** Quote
+#+begin_quote
+TODO
+#+end_quote
+
+{{{pagebreak}}}
+
+*** Tithi Reference  
+**** Shukla Paksha & Tithi (Waxing Phase — Gaining Light) 
+| Name        | Phase & Brightness Level           |
+|-------------+------------------------------------|
+| Pratipada   | ~0% – 7% (Just after New Moon)     |
+| Dwitiya     | ~7% – 13%                          |
+| Tritiya     | ~13% – 20%                         |
+| Chaturthi   | ~20% – 27%                         |
+| Panchami    | ~27% – 33%                         |
+| Shasthi     | ~33% – 40%                         |
+| Saptami     | ~40% – 47%                         |
+| Ashtami     | ~50% (First Quarter / Half Moon)   |
+| Navami      | ~53% – 60%                         |
+| Dashami     | ~60% – 67%                         |
+| Ekadashi    | ~67% – 73%                         |
+| Dwadashi    | ~73% – 80%                         |
+| Trayodashi  | ~80% – 87%                         |
+| Chaturdashi | ~87% – 93%                         |
+| Purnima     | 100% (Full Moon — Peak Brightness) |
+{{{pagebreak}}}
+
+**** Krishna Paksha & Tithi  (Waning Phase — Losing Light)
+| Name        | Phase & Brightness Level              |
+|-------------+---------------------------------------|
+| Pratipada   | ~93% – 100% (Just after Full Moon)    |
+| Dwitiya     | ~87% – 93%                            |
+| Tritiya     | ~80% – 87%                            |
+| Chaturthi   | ~73% – 80%                            |
+| Panchami    | ~67% – 73%                            |
+| Shasthi     | ~60% – 67%                            |
+| Saptami     | ~53% – 60%                            |
+| Ashtami     | ~50% (Third Quarter / Half Moon)      |
+| Navami      | ~40% – 47%                            |
+| Dashami     | ~33% – 40%                            |
+| Ekadashi    | ~27% – 33%                            |
+| Dwadashi    | ~20% – 27%                            |
+| Trayodashi  | ~13% – 20%                            |
+| Amavasya    | 0% (New Moon — Complete Darkness)     |
+{{{pagebreak}}}
+

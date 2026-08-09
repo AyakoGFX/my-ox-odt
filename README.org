@@ -1,0 +1,103 @@
+* hi guys  
+Today i will do a talk on ox-odt
+
+* so what is ODT
+An .odt file is an word processing document format used
+primarily by office suites like LibreOffice Writer and
+Apache OpenOffice.
+
+* So why use inside Emacs
+- Easy navigation
+- emacs tooling like
+  - ~consult-line~
+    - Search for a matching line.
+  - ~consult-imenu~
+    - Jump to a place in the buffer chosen
+  - ~consult-outline~
+    - Jump to an outline heading
+
+* So how it works with in Emacs & org-mode
+test.org -> ~C-c C-e o o~ -> test.odt -> PDF, Docx, etc
+
+* installing  
+- [[https://github.com/kjambunathan/org-mode-ox-odt?tab=readme-ov-file#installation][installation manual github]] 
+- how i install it
+  #+begin_src emacs-lisp
+    (use-package ox-odt
+      :vc (:url "https://github.com/kjambunathan/org-mode-ox-odt"
+                :lisp-dir "lisp")
+      :after org)
+  #+end_src
+
+add ox-odt to package-archives
+#+begin_src emacs-lisp
+(custom-set-variables
+ '(package-archives
+   (quote
+    (("gnu" . "https://elpa.gnu.org/packages/")
+     ("ox-odt" . "https://kjambunathan.github.io/elpa/")))))
+#+end_src
+
+* Creating your own style 
+and applying custom styles through a style template .ott file
+#+begin_src
+touch example.org
+open example.org 
+add    #+OPTIONS: H:10 num:t 
+C-c C-e o o
+open example.otd in libraoffice 
+F11 to open and change style thats stars with org prefix
+#+end_src
+
+and import in org file 
+#+begin_src 
+#+ODT_STYLES_FILE: "/path/to/example.ott"
+#+end_src
+
+- [[https://youtu.be/11UoRJotBfI?si=yQZVU0v21UfbUTdZ][Changing style in libra office YT]] 
+
+* how to find information 
+- https://kjambunathan.gitlab.io/org-mode-ox-odt/
+- https://kjambunathan.gitlab.io/org-mode-ox-odt/What-is-New.html
+- https://orgmode.org/org.html#OpenDocument-Text-Export
+
+* Page Break
+#+begin_src 
+#+ODT_EXTRA_STYLES: <style:style style:name="PageBreak" style:family="paragraph"
+#+ODT_EXTRA_STYLES:              style:parent-style-name="Standard">
+#+ODT_EXTRA_STYLES:   <style:paragraph-properties fo:break-before="page"/>
+#+ODT_EXTRA_STYLES: </style:style>
+#+MACRO: pagebreak #+ODT: <text:p text:style-name="PageBreak"/>
+
+# insert page break
+{{{pagebreak}}}
+#+end_src
+
+* HEAD INFO 
+#+begin_src 
+#+AUTHOR: kishore
+#+DATE: <2026-08-06 Thu>
+#+TITLE: NOTES ON SOME THING 
+#+SUBTITLE: Ancient Hindu Astrology
+#+end_src
+
+** HEAD Options 
+#+begin_src 
+#+OPTIONS: num:nil toc:nil H:9
+num:nil  = turn off numbered hedding
+toc:nil  = trun off table of connants
+H:9      = Enable upto 9 heddings
+#+end_src
+
+** Insert Default Template
+~C-c C-e # odt RET~
+#+begin_src 
+#+odt_preferred_output_format:
+#+odt_styles_file:
+#+odt_extra_images:
+#+odt_extra_styles:
+#+odt_extra_automatic_styles:
+#+odt_master_styles:
+#+odt_content_template_file:
+#+odt_automatic_styles:
+#+end_src
