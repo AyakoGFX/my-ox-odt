@@ -1,0 +1,67 @@
+#+TITLE: Rainbow Text Colors and Highlights
+#+OPTIONS: toc:nil num:nil
+#+odt_preferred_output_format: pdf
+
+# ==============================================================================
+# 1. SEPARATE TEXT COLORS (ROYGBIV)
+# Note: Yellow text uses a darker gold (#f57f17) so it stays readable on white paper.
+# ==============================================================================
+#+odt_extra_styles: <style:style style:name="RedText" style:family="text"><style:text-properties fo:color="#e53935"/></style:style>
+#+odt_extra_styles: <style:style style:name="OrangeText" style:family="text"><style:text-properties fo:color="#fb8c00"/></style:style>
+#+odt_extra_styles: <style:style style:name="YellowText" style:family="text"><style:text-properties fo:color="#f57f17"/></style:style>
+#+odt_extra_styles: <style:style style:name="GreenText" style:family="text"><style:text-properties fo:color="#43a047"/></style:style>
+#+odt_extra_styles: <style:style style:name="BlueText" style:family="text"><style:text-properties fo:color="#1e88e5"/></style:style>
+#+odt_extra_styles: <style:style style:name="IndigoText" style:family="text"><style:text-properties fo:color="#3f51b5"/></style:style>
+#+odt_extra_styles: <style:style style:name="VioletText" style:family="text"><style:text-properties fo:color="#8e24aa"/></style:style>
+
+# Macros for Text Colors
+#+MACRO: red @@odt:<text:span text:style-name="RedText">$1</text:span>@@
+#+MACRO: orange @@odt:<text:span text:style-name="OrangeText">$1</text:span>@@
+#+MACRO: yellow @@odt:<text:span text:style-name="YellowText">$1</text:span>@@
+#+MACRO: green @@odt:<text:span text:style-name="GreenText">$1</text:span>@@
+#+MACRO: blue @@odt:<text:span text:style-name="BlueText">$1</text:span>@@
+#+MACRO: indigo @@odt:<text:span text:style-name="IndigoText">$1</text:span>@@
+#+MACRO: violet @@odt:<text:span text:style-name="VioletText">$1</text:span>@@
+
+
+# ==============================================================================
+# 2. SEPARATE HIGHLIGHT BACKGROUNDS (ROYGBIV Pastels)
+# ==============================================================================
+#+odt_extra_styles: <style:style style:name="RedHL" style:family="text"><style:text-properties fo:background-color="#ffcdd2"/></style:style>
+#+odt_extra_styles: <style:style style:name="OrangeHL" style:family="text"><style:text-properties fo:background-color="#ffe0b2"/></style:style>
+#+odt_extra_styles: <style:style style:name="YellowHL" style:family="text"><style:text-properties fo:background-color="#fff9c4"/></style:style>
+#+odt_extra_styles: <style:style style:name="GreenHL" style:family="text"><style:text-properties fo:background-color="#c8e6c9"/></style:style>
+#+odt_extra_styles: <style:style style:name="BlueHL" style:family="text"><style:text-properties fo:background-color="#bbdefb"/></style:style>
+#+odt_extra_styles: <style:style style:name="IndigoHL" style:family="text"><style:text-properties fo:background-color="#c5cae9"/></style:style>
+#+odt_extra_styles: <style:style style:name="VioletHL" style:family="text"><style:text-properties fo:background-color="#e1bee7"/></style:style>
+
+# Macros for Background Highlights
+#+MACRO: hl-red @@odt:<text:span text:style-name="RedHL">$1</text:span>@@
+#+MACRO: hl-orange @@odt:<text:span text:style-name="OrangeHL">$1</text:span>@@
+#+MACRO: hl-yellow @@odt:<text:span text:style-name="YellowHL">$1</text:span>@@
+#+MACRO: hl-green @@odt:<text:span text:style-name="GreenHL">$1</text:span>@@
+#+MACRO: hl-blue @@odt:<text:span text:style-name="BlueHL">$1</text:span>@@
+#+MACRO: hl-indigo @@odt:<text:span text:style-name="IndigoHL">$1</text:span>@@
+#+MACRO: hl-violet @@odt:<text:span text:style-name="VioletHL">$1</text:span>@@
+
+
+* Rainbow Text Color Examples
+
+- {{{red(Red Text)}}}
+- {{{orange(Orange Text)}}}
+- {{{yellow(Yellow Text)}}}
+- {{{green(Green Text)}}}
+- {{{blue(Blue Text)}}}
+- {{{indigo(Indigo Text)}}}
+- {{{violet(Violet Text)}}}
+
+
+* Rainbow Highlight Examples
+
+- {{{hl-red(Red Highlight)}}}
+- {{{hl-orange(Orange Highlight)}}}
+- {{{hl-yellow(Yellow Highlight)}}}
+- {{{hl-green(Green Highlight)}}}
+- {{{hl-blue(Blue Highlight)}}}
+- {{{hl-indigo(Indigo Highlight)}}}
+- {{{hl-violet(Violet Highlight)}}}

@@ -1,0 +1,115 @@
+# TITLE: SHARED ODT SETUP: PAGE BREAKS, CALLOUTS, TABLES, RAINBOW COLORS & HIGHLIGHTS
+
+# 1. PAGE BREAK STYLE & MACRO
+#+ODT_EXTRA_STYLES: <style:style style:name="PageBreak" style:family="paragraph"
+#+ODT_EXTRA_STYLES:               style:parent-style-name="Standard">
+#+ODT_EXTRA_STYLES:    <style:paragraph-properties fo:break-before="page"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+MACRO: pagebreak #+ODT: <text:p text:style-name="PageBreak"/>
+
+
+# 2. CALLOUT STYLES
+#+ODT_EXTRA_STYLES: <style:style style:name="InfoBox" style:family="paragraph" style:parent-style-name="Standard">
+#+ODT_EXTRA_STYLES:    <style:paragraph-properties fo:background-color="#e3f2fd"
+#+ODT_EXTRA_STYLES:                               fo:padding="0.12in"
+#+ODT_EXTRA_STYLES:                               fo:margin-top="0.1in"
+#+ODT_EXTRA_STYLES:                               fo:margin-bottom="0.1in"
+#+ODT_EXTRA_STYLES:                               fo:border-left="4.5pt solid #1976d2"
+#+ODT_EXTRA_STYLES:                               fo:border-right="none"
+#+ODT_EXTRA_STYLES:                               fo:border-top="none"
+#+ODT_EXTRA_STYLES:                               fo:border-bottom="none"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="WarningBox" style:family="paragraph" style:parent-style-name="Standard">
+#+ODT_EXTRA_STYLES:    <style:paragraph-properties fo:background-color="#fff3e0"
+#+ODT_EXTRA_STYLES:                               fo:padding="0.12in"
+#+ODT_EXTRA_STYLES:                               fo:margin-top="0.1in"
+#+ODT_EXTRA_STYLES:                               fo:margin-bottom="0.1in"
+#+ODT_EXTRA_STYLES:                               fo:border-left="4.5pt solid #f57c00"
+#+ODT_EXTRA_STYLES:                               fo:border-right="none"
+#+ODT_EXTRA_STYLES:                               fo:border-top="none"
+#+ODT_EXTRA_STYLES:                               fo:border-bottom="none"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+
+
+
+# 4. TEXT COLOR STYLES
+#+ODT_EXTRA_STYLES: <style:style style:name="RedText" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:color="#e53935"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="OrangeText" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:color="#fb8c00"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="YellowText" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:color="#f57f17"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="GreenText" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:color="#43a047"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="BlueText" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:color="#1e88e5"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="IndigoText" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:color="#3f51b5"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="VioletText" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:color="#8e24aa"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+
+# TEXT COLOR MACROS
+#+MACRO: red @@odt:<text:span text:style-name="RedText">$1</text:span>@@
+#+MACRO: orange @@odt:<text:span text:style-name="OrangeText">$1</text:span>@@
+#+MACRO: yellow @@odt:<text:span text:style-name="YellowText">$1</text:span>@@
+#+MACRO: green @@odt:<text:span text:style-name="GreenText">$1</text:span>@@
+#+MACRO: blue @@odt:<text:span text:style-name="BlueText">$1</text:span>@@
+#+MACRO: indigo @@odt:<text:span text:style-name="IndigoText">$1</text:span>@@
+#+MACRO: violet @@odt:<text:span text:style-name="VioletText">$1</text:span>@@
+
+
+# 5. HIGHLIGHT STYLES
+#+ODT_EXTRA_STYLES: <style:style style:name="RedHL" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:background-color="#ffcdd2"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="OrangeHL" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:background-color="#ffe0b2"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="YellowHL" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:background-color="#fff9c4"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="GreenHL" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:background-color="#c8e6c9"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="BlueHL" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:background-color="#bbdefb"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="IndigoHL" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:background-color="#c5cae9"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+#+ODT_EXTRA_STYLES: <style:style style:name="VioletHL" style:family="text">
+#+ODT_EXTRA_STYLES:    <style:text-properties fo:background-color="#e1bee7"/>
+#+ODT_EXTRA_STYLES: </style:style>
+
+
+# HIGHLIGHT MACROS
+#+MACRO: hl-red @@odt:<text:span text:style-name="RedHL">$1</text:span>@@
+#+MACRO: hl-orange @@odt:<text:span text:style-name="OrangeHL">$1</text:span>@@
+#+MACRO: hl-yellow @@odt:<text:span text:style-name="YellowHL">$1</text:span>@@
+#+MACRO: hl-green @@odt:<text:span text:style-name="GreenHL">$1</text:span>@@
+#+MACRO: hl-blue @@odt:<text:span text:style-name="BlueHL">$1</text:span>@@
+#+MACRO: hl-indigo @@odt:<text:span text:style-name="IndigoHL">$1</text:span>@@
+#+MACRO: hl-violet @@odt:<text:span text:style-name="VioletHL">$1</text:span>@@

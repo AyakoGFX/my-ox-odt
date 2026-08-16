@@ -1,19 +1,15 @@
 #+AUTHOR: kishore
-#+DATE: <2026-08-06 Thu>
+#+DATE: <2026-08-09 Sun> 
 #+TITLE: NOTES ON James Brahâs 
 #+SUBTITLE: Ancient Hindu Astrology For the Modern Western Astrologer Revised and Expanded 2020 Edition (James Braha)
+#+STARTUP: content
 #+OPTIONS: num:nil toc:nil H:9
 #+odt_preferred_output_format: pdf
-#+odt_styles_file: ./ef-summer-tmp.ott
-
-#+ODT_EXTRA_STYLES: <style:style style:name="PageBreak" style:family="paragraph"
-#+ODT_EXTRA_STYLES:              style:parent-style-name="Standard">
-#+ODT_EXTRA_STYLES:   <style:paragraph-properties fo:break-before="page"/>
-#+ODT_EXTRA_STYLES: </style:style>
-#+MACRO: pagebreak #+ODT: <text:p text:style-name="PageBreak"/>
+#+odt_styles_file: ../ott/ef-summer-tmp.ott
+#+SETUPFILE: ../setupfile/odt-setup.org
 
 #+ATTR_ODT: :scale 0.3
-[[file:media/image1.jpg]]
+[[file:figures/image1.jpg]]
 
 * The technique that author used that did not work for him are
 1. Vargottama
@@ -50,28 +46,28 @@
 {{{pagebreak}}}
 
 ** PLANETARY SYMBOLS
-[[file:media/image2.png]]
+[[file:figures/image2.png]]
 
 ** SIGN SYMBOLS
-[[file:media/image3.png]]
+[[file:figures/image3.png]]
 
 {{{pagebreak}}}
 
 ** PLANETARY DIRECTIONS
-[[file:media/image4.png]]
+[[file:figures/image4.png]]
 
 ** BODY RULERSHIPS
-[[file:media/image5.png]]
+[[file:figures/image5.png]]
 
 {{{pagebreak}}}
 ** South and North Indian Chart
 #+CAPTION: South Chatr 
 #+ATTR_ODT: :scale 0.5
-[[file:media/image6.png]]
+[[file:figures/image6.png]]
 
 #+CAPTION: North Chatr 
 #+ATTR_ODT: :scale 0.5
-[[file:media/image7.png]] 
+[[file:figures/image7.png]] 
 
 {{{pagebreak}}}
 ** My zodiac charts
@@ -80,23 +76,32 @@
   - 
     #+ATTR_ODT: :width 7 :height 7
     #+CAPTION: English 
-    [[file:media/image8.png]]
+    [[file:figures/image8.png]]
   - 
     #+ATTR_ODT: :width 7 :height 7
     #+CAPTION: Thanglish 
-    [[file:media/image9.png]]
+    [[file:figures/image9.png]]
 
 #+ATTR_ODT: :list-table t
 - 
   - 
     #+ATTR_ODT: :width 7 :height 7
     #+CAPTION: Tamil
-    [[file:media/image6.png]]
+    [[file:figures/image6.png]]
   - 
      #+ATTR_ODT: :width 7 :height 7
      #+CAPTION: all 2 in 1
-     [[file:media/image11.png]]
+     [[file:figures/image11.png]]
 
+{{{pagebreak}}}
+** Exalted / Debilitated
+#+CAPTION: Exalted
+#+ATTR_ODT: :width 9 :height 9
+[[file:figures/fig-20260816-225001.png]]
+
+#+CAPTION: Debilitated
+#+ATTR_ODT: :width 9 :height 9
+[[file:figures/fig-20260816-226001.png]]
 
 {{{pagebreak}}}
 
@@ -136,9 +141,9 @@ The negative effects of the Sun are somewhat easily altered when the Sun is aspe
 by a benefic.
 
 Therefore, when aspected by *Venus*, *Jupiter*, *Mercury*, or the *Moon*, the
-oSun will produce rather beneficial results. Also, as all planets have certain house
+Sun will produce rather beneficial results. Also, as all planets have certain house
 placements where their energy is more compatible, so it is that the Sun produces excellent
-results in the *upachaya*, or growing houses /(3rd, 6th, 10th, and 11th),/ where malefics
+results in the *upachaya*, or growing houses {{{hl-red( (3rd\, 6th\, 10th\, and 11th) )}}} where malefics
 are welcomed.
 
 The best placement for the Sun is the 10th house, where it receives dik
@@ -161,7 +166,7 @@ Most Important next to ascendant
 *Waxing Moon* (Shukla Paksha):
  - /The Moon is moving away from the Sun, heading towards the point directly opposite it (7 houses away / 180°) Vedic term: Shukla Paksha/
 #+ATTR_ODT: :anchor paragraph :width 5
-[[file:media/image12.png]]
+[[file:figures/image12.png]]
 
 *Waning Moon* (Krishna Paksha):
  - /The Moon has passed the opposite point (Full Moon) and is now moving back towards the Sun to meet it again. Vedic term: Krishna Paksha/
@@ -188,7 +193,20 @@ Most Important next to ascendant
 {{{pagebreak}}}
 **** Quote
 #+begin_quote
-TODO
+The *Moon* is cold, moist, and feminine. 
+
+It is best placed in *Taurus*, where it is *exalted*, 
+and most poorly placed in *Scorpio*, its fallen sign. 
+
+The Moon rules *Cancer* and gives very good results in that sign.
+
+It receives *dik bala*, or directional strength, in the /4th house, where it gives excellent results/. 
+The friends who welcome the Moon in their houses are the *Sun* and *Mercury*. 
+
+The rest of the planets are neutral to the Moon.
+There are no enemies.
+
+Another name for the Moon is Soma. Pearls or silver may be worn to strengthen a weak, waning, or afflicted Moon.
 #+end_quote
 
 {{{pagebreak}}}
@@ -215,21 +233,70 @@ TODO
 {{{pagebreak}}}
 
 **** Krishna Paksha & Tithi  (Waning Phase — Losing Light)
-| Name        | Phase & Brightness Level              |
-|-------------+---------------------------------------|
-| Pratipada   | ~93% – 100% (Just after Full Moon)    |
-| Dwitiya     | ~87% – 93%                            |
-| Tritiya     | ~80% – 87%                            |
-| Chaturthi   | ~73% – 80%                            |
-| Panchami    | ~67% – 73%                            |
-| Shasthi     | ~60% – 67%                            |
-| Saptami     | ~53% – 60%                            |
-| Ashtami     | ~50% (Third Quarter / Half Moon)      |
-| Navami      | ~40% – 47%                            |
-| Dashami     | ~33% – 40%                            |
-| Ekadashi    | ~27% – 33%                            |
-| Dwadashi    | ~20% – 27%                            |
-| Trayodashi  | ~13% – 20%                            |
-| Amavasya    | 0% (New Moon — Complete Darkness)     |
+| Name       | Phase & Brightness Level           |
+|------------+------------------------------------|
+| Pratipada  | ~93% – 100% (Just after Full Moon) |
+| Dwitiya    | ~87% – 93%                         |
+| Tritiya    | ~80% – 87%                         |
+| Chaturthi  | ~73% – 80%                         |
+| Panchami   | ~67% – 73%                         |
+| Shasthi    | ~60% – 67%                         |
+| Saptami    | ~53% – 60%                         |
+| Ashtami    | ~50% (Third Quarter / Half Moon)   |
+| Navami     | ~40% – 47%                         |
+| Dashami    | ~33% – 40%                         |
+| Ekadashi   | ~27% – 33%                         |
+| Dwadashi   | ~20% – 27%                         |
+| Trayodashi | ~13% – 20%                         |
+| Amavasya   | 0% (New Moon — Complete Darkness)  |
 {{{pagebreak}}}
 
+** THE MARS  
+Page 57
+
+*** INDICATIONS OF THE MARS 
+ - brothers and sisters (except the eldest, which is ruled by Jupiter)
+ - courage, bravery, heroic deeds
+ - sports
+ - property
+ - computer work, mechanical or technical ability
+ - builders, designers, engineers, surgeons, mechanics
+ - the military, soldiers, police, war
+ - generals, commanders, rulers
+ - accidents, violence, fires
+ - cuts, burns, bruises
+ - ambition, motivation, desires
+ - physical strength, forcefulness
+ - temper, arguments, fights
+ - weapons, guns, Explosives
+ - energy, aggressiveness
+ - passions, sex
+ - medical operations
+ - the blood, muscular system, bone marrow, fevers
+ - Tuesday
+ - southern direction
+ - red coral
+
+{{{pagebreak}}}
+**** Quote
+#+begin_quote
+Mars causes troubles, disputes, and miseries unless it is posited in one of the *upachaya*,
+or growing, houses /(the 3rd, 6th, 10th, or 11th),/ where malefics produce good effects.
+Even though malefics are good in these houses, malefic in the 3rd will hurt brothers
+and sisters, while malefics in the 11th may hurt the eldest sibling, friends, and groups.
+
+Mars is masculine, dry, and fiery. It is best placed in the *10th house*, where it receives
+*dik bala*, or directional strength. 
+
+It operates best in *Capricorn*, its exalted sign, and worst in *Cancer*, its fallen placement.
+It also functions well in *Aries* and *Scorpio*, the signs it rules. 
+
+The friends who welcome Mars in their houses are the *Sun*, *Moon*, and *Jupiter*. 
+*Mercury* is its enemy, 
+
+while Venus and Saturn are neutral in friendship.
+The scriptures relate that Mars represents the five senses.
+
+Another common name for Mars is Mangal.
+#+end_quote
+{{{pagebreak}}}

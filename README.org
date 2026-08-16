@@ -1,3 +1,10 @@
+#+STARTUP: content
+
+* how to find information 
+- https://kjambunathan.gitlab.io/org-mode-ox-odt/
+- https://kjambunathan.gitlab.io/org-mode-ox-odt/What-is-New.html
+- https://orgmode.org/org.html#OpenDocument-Text-Export
+
 * hi guys  
 Today i will do a talk on ox-odt
 
@@ -56,11 +63,6 @@ and import in org file
 
 - [[https://youtu.be/11UoRJotBfI?si=yQZVU0v21UfbUTdZ][Changing style in libra office YT]] 
 
-* how to find information 
-- https://kjambunathan.gitlab.io/org-mode-ox-odt/
-- https://kjambunathan.gitlab.io/org-mode-ox-odt/What-is-New.html
-- https://orgmode.org/org.html#OpenDocument-Text-Export
-
 * Page Break
 #+begin_src 
 #+ODT_EXTRA_STYLES: <style:style style:name="PageBreak" style:family="paragraph"
@@ -90,7 +92,7 @@ H:9      = Enable upto 9 heddings
 #+end_src
 
 ** Insert Default Template
-~C-c C-e # odt RET~
+c~C-c C-e # odt RET~
 #+begin_src 
 #+odt_preferred_output_format:
 #+odt_styles_file:

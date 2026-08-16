@@ -1,0 +1,79 @@
+#+TITLE: ODT Setup File Test Document
+#+AUTHOR: Kishore
+#+DATE: <2026-08-11 Tue>
+#+OPTIONS: toc:t num:nil H:9
+#+ODT_PREFERRED_OUTPUT_FORMAT: pdf
+
+# Include all styles and macros from the setup file
+#+SETUPFILE: ./odt-setup.org
+#+odt_styles_file: ../ott/ef-summer-tmp.ott
+
+
+* Page 1: Rainbow Text Colors & Highlights
+
+** 1. Rainbow Text Colors
+- Red text: {{{red(This is Red text)}}}
+- Orange text: {{{orange(This is Orange text)}}}
+- Yellow text: {{{yellow(This is Yellow text)}}}
+- Green text: {{{green(This is Green text)}}}
+- Blue text: {{{blue(This is Blue text)}}}
+- Indigo text: {{{indigo(This is Indigo text)}}}
+- Violet text: {{{violet(This is Violet text)}}}
+
+{{{pagebreak}}}
+
+** 2. Rainbow Highlights
+- Red highlight: {{{hl-red(Red Highlight)}}}
+- Orange highlight: {{{hl-orange(Orange Highlight)}}}
+- Yellow highlight: {{{hl-yellow(Yellow Highlight)}}}
+- Green highlight: {{{hl-green(Green Highlight)}}}
+- Blue highlight: {{{hl-blue(Blue Highlight)}}}
+- Indigo highlight: {{{hl-indigo(Indigo Highlight)}}}
+- Violet highlight: {{{hl-violet(Violet Highlight)}}}
+
+{{{pagebreak}}}
+
+** 3. Inline Paragraph Test
+Here is standard body text containing {{{red(colored red text)}}} placed alongside an {{{hl-yellow(important yellow highlight)}}}, followed by a {{{hl-green(passed check)}}} and {{{blue(blue references)}}}.
+
+
+{{{pagebreak}}}
+
+
+* Page 2: Callout Boxes, Subheadings & Tables
+
+** 1. Callout & Alert Boxes Test
+
+*** Info / Callout Box
+#+attr_odt: :style "InfoBox"
+#+begin_quote
+*Note:* This is an important info box with a blue accent line.
+#+end_quote
+
+*** Warning / Alert Box
+#+attr_odt: :style "WarningBox"
+#+begin_quote
+*Warning:* This is a caution block for critical warnings.
+#+end_quote
+
+
+** 2. Deep Subheadings
+*** Subheading Level 3
+**** Subheading Level 4
+***** Subheading Level 5
+****** Subheading Level 6
+
+
+** 3. Table Formatting Test
+
+| Feature / Task | Status Color           | Priority Highlight           |
+|----------------+------------------------+------------------------------|
+| Core Engine    | {{{red(Critical)}}}    | {{{hl-yellow(In Progress)}}} |
+| UI Redesign    | {{{green(Completed)}}} | {{{hl-green(Verified)}}}     |
+| Documentation  | {{{blue(Optional)}}}   | {{{hl-blue(Reviewing)}}}     |
+
+| Component   | Lead               | Health Status                |
+|-------------+--------------------+------------------------------|
+| Database    | {{{indigo(Alex)}}} | {{{hl-green(Healthy)}}}      |
+| Auth Server | {{{violet(Sam)}}}  | {{{hl-red(Degraded)}}}       |
+| API Gateway | {{{orange(Kim)}}}  | {{{hl-orange(Maintenance)}}} |

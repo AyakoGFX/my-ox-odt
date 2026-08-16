@@ -1,0 +1,4 @@
+
++ LINKS emacxs 
+ - [[https://youtu.be/WKZBGmxglwU?si=UrDOVAd6tWikW2bV][Export From Emacs to Microsoft Word Format (The Whole Writing Process) - YouTube]]
+ - [[https://youtu.be/WXYdqEFD_Fw?si=P21FJgUQdw_sOncV][Emacs | Standard Manuscript Format Export From Org Mode | Just Imagine! - YouTube]]
