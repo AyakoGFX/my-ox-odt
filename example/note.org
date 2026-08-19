@@ -4,11 +4,13 @@
 #+SUBTITLE: Ancient Hindu Astrology For the Modern Western Astrologer Revised and Expanded 2020 Edition (James Braha)
 #+STARTUP: content
 #+OPTIONS: num:nil toc:nil H:9
+
 #+odt_preferred_output_format: pdf
 #+odt_styles_file: ../ott/ef-summer-tmp.ott
 #+SETUPFILE: ../setupfile/odt-setup.org
 
 #+ATTR_ODT: :scale 0.3
+#+ATTR_ORG: :width 300
 [[file:figures/image1.jpg]]
 
 * The technique that author used that did not work for him are
@@ -46,27 +48,33 @@
 {{{pagebreak}}}
 
 ** PLANETARY SYMBOLS
+#+ATTR_ORG: :width 300
 [[file:figures/image2.png]]
 
 ** SIGN SYMBOLS
+#+ATTR_ORG: :width 300
 [[file:figures/image3.png]]
 
 {{{pagebreak}}}
 
 ** PLANETARY DIRECTIONS
+#+ATTR_ORG: :width 300
 [[file:figures/image4.png]]
 
 ** BODY RULERSHIPS
+#+ATTR_ORG: :width 300
 [[file:figures/image5.png]]
 
 {{{pagebreak}}}
 ** South and North Indian Chart
 #+CAPTION: South Chatr 
 #+ATTR_ODT: :scale 0.5
+#+ATTR_ORG: :width 300
 [[file:figures/image6.png]]
 
 #+CAPTION: North Chatr 
 #+ATTR_ODT: :scale 0.5
+#+ATTR_ORG: :width 300
 [[file:figures/image7.png]] 
 
 {{{pagebreak}}}
@@ -97,10 +105,12 @@
 ** Exalted / Debilitated
 #+CAPTION: Exalted
 #+ATTR_ODT: :width 9 :height 9
+#+ATTR_ORG: :width 300
 [[file:figures/fig-20260816-225001.png]]
 
 #+CAPTION: Debilitated
 #+ATTR_ODT: :width 9 :height 9
+#+ATTR_ORG: :width 300
 [[file:figures/fig-20260816-226001.png]]
 
 {{{pagebreak}}}
@@ -166,6 +176,7 @@ Most Important next to ascendant
 *Waxing Moon* (Shukla Paksha):
  - /The Moon is moving away from the Sun, heading towards the point directly opposite it (7 houses away / 180°) Vedic term: Shukla Paksha/
 #+ATTR_ODT: :anchor paragraph :width 5
+#+ATTR_ORG: :width 300
 [[file:figures/image12.png]]
 
 *Waning Moon* (Krishna Paksha):
